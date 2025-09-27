@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Pet - CSS & JavaScript Assignment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>🐾 Digital Pet</h1>
+        <p class="subtitle">CSS3 Animations + JavaScript Functions Demo</p>
+        
+        <!-- Pet Display Area -->
+        <div class="pet-container" id="petContainer">
+            <div class="pet" id="pet">🐣</div>
+        </div>
+
+        <!-- Pet Stats -->
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-value" id="happinessValue">50</div>
+                <div>Happiness</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="happinessBar" style="width: 50%;"></div>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" id="energyValue">80</div>
+                <div>Energy</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="energyBar" style="width: 80%;"></div>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" id="codeSkillValue">0</div>
+                <div>Code Skill</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="codeSkillBar" style="width: 0%;"></div>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" id="levelValue">1</div>
+                <div>Level</div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="actions">
+            <button class="btn feed" onclick="feedPet()">🍎 Feed</button>
+            <button class="btn play" onclick="playWithPet()">🎮 Play</button>
+            <button class="btn sleep" onclick="sleepPet()">😴 Sleep</button>
+            <button class="btn code" onclick="codingSession()">💻 Code</button>
+        </div>
+
+        <!-- Loading Animation -->
+        <div class="loading" id="loading"></div>
+
+        <!-- Modal for notifications -->
+        <div class="modal" id="modal">
+            <div class="modal-content">
+                <h3 id="modalTitle">Notification</h3>
+                <p id="modalMessage">Your pet is happy!</p>
+                <button class="btn" onclick="closeModal()">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
